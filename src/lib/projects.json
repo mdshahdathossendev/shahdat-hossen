@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "title": "StartupForge",
+    "description": "StartupForge is a modern platform designed to connect ambitious founders with talented collaborators.",
+    "longDescription": "StartupForge is a collaboration platform where founders can showcase their startups and connect with skilled collaborators. The platform provides role-based dashboards and opportunities for meaningful partnerships.",
+    "tech": ["Next.js", "React", "Tailwind CSS", "MongoDB"],
+    "github": "https://github.com/mdshahdathossendev/startupforge",
+    "live": "https://startupforge-theta.vercel.app",
+    "challenges": [
+      "Implementing role-based authentication and authorization.",
+      "Designing separate dashboards for founders and collaborators.",
+      "Managing dynamic data fetching and API integration."
+    ],
+    "futurePlans": [
+      "Add real-time messaging between users.",
+      "Implement notifications for collaboration requests.",
+      "Improve dashboard analytics and user experience."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Pet Adoption Platform",
+    "description": "Pet Adoption Platform is a modern web application that helps users find and adopt pets easily.",
+    "longDescription": "The platform connects pet owners, shelters, and adopters in one place. Users can browse available pets, view detailed information, and submit adoption requests through a responsive and user-friendly interface.",
+    "tech": ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+    "github": "https://github.com/mdshahdathossendev/pet-adoption-platform",
+    "live": "https://pet-adoption-platform-omega.vercel.app",
+    "challenges": [
+      "Building a responsive and interactive user interface.",
+      "Managing pet adoption request workflows.",
+      "Optimizing animations without affecting performance."
+    ],
+    "futurePlans": [
+      "Add user authentication and profile management.",
+      "Implement a pet recommendation system.",
+      "Enable real-time adoption request tracking."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Modern E-Commerce Platform (TechNova)",
+    "description": "TechNova is a modern and responsive full-stack e-commerce platform designed to provide users with a seamless online shopping experience.",
+    "longDescription": "Users can browse products, view product details, manage their shopping cart, and enjoy a clean and intuitive interface. The project includes both frontend and backend functionalities for a complete e-commerce experience.",
+    "tech": [
+      "TypeScript",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "github": "https://github.com/mdshahdathossendev/technova",
+    "live": "https://technova-pied-kappa.vercel.app",
+    "challenges": [
+      "Implementing secure authentication and authorization.",
+      "Managing API integration between frontend and backend.",
+      "Handling state management for cart and user sessions."
+    ],
+    "futurePlans": [
+      "Integrate online payment gateways.",
+      "Add advanced product filtering and search functionality.",
+      "Implement order tracking and user reviews."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Organic Food - E-Commerce Platform",
+    "description": "Organic Food is a modern and responsive e-commerce platform designed for purchasing fresh and organic food products online.",
+    "longDescription": "The platform provides users with a seamless shopping experience for fruits, vegetables, meat, and grocery items through an intuitive and responsive interface.",
+    "tech": [
+      "Next.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Groq API"
+    ],
+    "github": "https://github.com/mdshahdathossendev/orgnaic-food",
+    "live": "https://orgnaic-food.vercel.app",
+    "challenges": [
+      "Integrating AI-powered features using APIs.",
+      "Managing product data efficiently.",
+      "Building a responsive UI for different devices."
+    ],
+    "futurePlans": [
+      "Add online payment integration.",
+      "Implement AI-based food recommendations.",
+      "Introduce delivery tracking and wishlist functionality."
+    ]
+  }
+]
