@@ -20,7 +20,6 @@ const page = () => {
             <Qualification />
             <Experience />
             <Projects limit={3} showViewAll={true} />
-            <Services/>
             <Contact />
             <Footer />
         </>
